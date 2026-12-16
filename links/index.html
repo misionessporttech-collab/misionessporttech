@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Misiones Sport Tech · Links</title>
+<meta name="description" content="Grabamos, transmitimos y analizamos partidos en Posadas, Misiones. Todos nuestros canales en un solo lugar.">
+<meta property="og:title" content="Misiones Sport Tech">
+<meta property="og:description" content="Cada partido merece ser visto. WhatsApp, YouTube, Instagram y web.">
+<meta name="theme-color" content="#0B0B0C">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 100'%3E%3Crect x='5' y='5' width='140' height='90' rx='10' fill='%230B0B0C' stroke='%23F4F4F0' stroke-width='8'/%3E%3Cline x1='75' y1='5' x2='75' y2='95' stroke='%23F4F4F0' stroke-width='8'/%3E%3Ccircle cx='75' cy='50' r='18' fill='%2322E37A'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Kanit:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--negro:#0B0B0C;--tiza:#F4F4F0;--verde:#22E37A;--gris:#8A8F96}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--negro);color:var(--tiza);font-family:'Kanit',Arial,sans-serif;-webkit-font-smoothing:antialiased}
+body{min-height:100vh;display:flex;justify-content:center;position:relative;overflow-x:hidden}
+/* Fondo: cancha vista desde arriba + escaneo */
+.campo{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.campo svg{position:absolute;left:50%;top:50%;width:170vmax;height:170vmax;transform:translate(-50%,-50%) rotate(90deg);opacity:.11}
+.campo::before{content:"";position:absolute;inset:0;
+background:radial-gradient(70% 45% at 50% 8%,rgba(34,227,122,.20),transparent 70%),
+radial-gradient(60% 40% at 50% 100%,rgba(34,227,122,.08),transparent 70%)}
+.scan{position:absolute;left:0;right:0;height:140px;top:-140px;
+background:linear-gradient(180deg,transparent,rgba(34,227,122,.10) 60%,rgba(34,227,122,.35) 98%,transparent);
+animation:scan 7s cubic-bezier(.45,0,.55,1) infinite}
+.scan::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:1px;background:rgba(34,227,122,.7);box-shadow:0 0 12px rgba(34,227,122,.8)}
+@keyframes scan{0%{transform:translateY(0)}100%{transform:translateY(calc(100vh + 280px))}}
+.grano{position:absolute;inset:0;opacity:.05;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:3px 3px}
+main{position:relative;z-index:1;width:100%;max-width:460px;padding:52px 20px 36px;display:flex;flex-direction:column;align-items:center}
+/* Estado */
+.estado{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border:1px solid rgba(34,227,122,.35);border-radius:999px;
+font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--verde);background:rgba(34,227,122,.06)}
+.estado i{width:7px;height:7px;border-radius:50%;background:var(--verde);box-shadow:0 0 0 0 rgba(34,227,122,.7);animation:pulso 1.8s infinite}
+@keyframes pulso{0%{box-shadow:0 0 0 0 rgba(34,227,122,.6)}70%{box-shadow:0 0 0 9px rgba(34,227,122,0)}100%{box-shadow:0 0 0 0 rgba(34,227,122,0)}}
+/* Logo con visor */
+.visor{position:relative;margin:30px 0 8px;padding:22px 28px}
+.visor b{position:absolute;width:18px;height:18px;border-color:var(--verde);border-style:solid;opacity:.9}
+.visor b:nth-child(1){top:0;left:0;border-width:2px 0 0 2px}
+.visor b:nth-child(2){top:0;right:0;border-width:2px 2px 0 0}
+.visor b:nth-child(3){bottom:0;left:0;border-width:0 0 2px 2px}
+.visor b:nth-child(4){bottom:0;right:0;border-width:0 2px 2px 0}
+.logo{display:flex;align-items:center;gap:14px}
+.logo .t{font-family:'Bebas Neue',Arial,sans-serif;font-size:40px;line-height:.86;letter-spacing:.5px}
+.logo .t span{color:var(--verde)}
+h1{font-family:'Bebas Neue',Arial,sans-serif;font-weight:400;font-size:54px;line-height:.9;text-align:center;margin:22px 0 10px;letter-spacing:.5px}
+h1 span{color:var(--verde)}
+.sub{font-size:14px;color:#B4B4AF;text-align:center;line-height:1.55;margin:0 0 30px}
+nav{width:100%;display:flex;flex-direction:column;gap:12px}
+a.btn{position:relative;display:grid;grid-template-columns:34px 1fr 18px;align-items:center;gap:14px;width:100%;padding:16px 18px;border-radius:14px;
+background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.02));
+border:1px solid rgba(255,255,255,.09);color:var(--tiza);text-decoration:none;
+-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease;overflow:hidden}
+a.btn::before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(34,227,122,.14) 50%,transparent 70%);
+transform:translateX(-120%);transition:transform .6s ease}
+a.btn:hover,a.btn:focus-visible{transform:translateY(-2px);border-color:rgba(34,227,122,.6);box-shadow:0 10px 30px -12px rgba(34,227,122,.45);outline:none}
+a.btn:hover::before,a.btn:focus-visible::before{transform:translateX(120%)}
+.num{font-family:'Bebas Neue',Arial,sans-serif;font-size:22px;color:var(--verde);letter-spacing:.5px}
+.txt{display:flex;flex-direction:column;line-height:1.2}
+.txt strong{font-weight:600;font-size:16px}
+.txt small{font-size:12.5px;color:var(--gris);margin-top:3px}
+.ico{width:18px;height:18px;color:var(--gris);transition:color .18s ease,transform .18s ease}
+a.btn:hover .ico{color:var(--verde);transform:translateX(2px)}
+a.btn.prim{background:linear-gradient(135deg,#22E37A,#16b862);border-color:transparent;color:var(--negro);box-shadow:0 14px 40px -16px rgba(34,227,122,.7)}
+a.btn.prim .num,a.btn.prim .ico{color:var(--negro)}
+a.btn.prim .txt small{color:#0d4a2a}
+a.btn.prim .txt strong{font-size:17px}
+a.btn.prim::before{background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);animation:brillo 4.5s ease-in-out infinite}
+@keyframes brillo{0%,60%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
+.sep{width:100%;display:flex;align-items:center;gap:10px;margin:16px 0 4px;color:var(--gris);
+font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:600}
+.sep::before,.sep::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.12),transparent)}
+footer{margin-top:34px;text-align:center}
+footer p{margin:0;font-size:12px;color:#6f6f73;line-height:1.6}
+@media (prefers-reduced-motion: reduce){
+.scan,.estado i,a.btn.prim::before{animation:none}
+.scan{display:none}
+}
+</style>
+</head>
+<body>
+<div class="campo" aria-hidden="true">
+<svg viewBox="0 0 150 100" preserveAspectRatio="xMidYMid meet">
+<g fill="none" stroke="#F4F4F0" stroke-width=".5">
+<rect x="5" y="5" width="140" height="90" rx="3"/>
+<line x1="75" y1="5" x2="75" y2="95"/>
+<circle cx="75" cy="50" r="12"/>
+</g>
+<circle cx="75" cy="50" r="1.4" fill="#22E37A"/>
+</svg>
+<div class="scan"></div>
+<div class="grano"></div>
+</div>
+<main>
+<div class="estado"><i></i>Posadas · Misiones</div>
+<div class="visor" aria-label="Misiones Sport Tech">
+<b></b><b></b><b></b><b></b>
+<div class="logo">
+<svg width="68" height="45" viewBox="0 0 150 100" aria-hidden="true"><rect x="5" y="5" width="140" height="90" rx="10" fill="none" stroke="#F4F4F0" stroke-width="8"/><line x1="75" y1="5" x2="75" y2="95" stroke="#F4F4F0" stroke-width="8"/><circle cx="75" cy="50" r="18" fill="#22E37A"/></svg>
+<div class="t">MISIONES<br><span>SPORT TECH</span></div>
+</div>
+</div>
+<h1>Cada partido<br><span>merece ser visto</span></h1>
+<p class="sub">Grabación, transmisión y análisis de partidos<br>con tecnología de nivel profesional.</p>
+<nav>
+<a class="btn prim" href="https://wa.me/34627031797?text=Hola%20Misiones%20Sport%20Tech!%20Quiero%20info%20para%20grabar%20los%20partidos%20de%20mi%20equipo." target="_blank" rel="noopener">
+<span class="num">01</span>
+<span class="txt"><strong>Pedí tu cotización</strong><small>Respuesta por WhatsApp</small></span>
+<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+</a>
+<a class="btn" href="https://www.youtube.com/@MisionesSportTech" target="_blank" rel="noopener">
+<span class="num">02</span>
+<span class="txt"><strong>YouTube</strong><small>Partidos completos y resúmenes</small></span>
+<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+</a>
+<a class="btn" href="https://www.instagram.com/misionessporttech/" target="_blank" rel="noopener">
+<span class="num">03</span>
+<span class="txt"><strong>Instagram</strong><small>Jugadas, estadísticas y tomas con dron</small></span>
+<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+</a>
+<a class="btn" href="https://misionessporttech.com.ar/" target="_blank" rel="noopener">
+<span class="num">04</span>
+<span class="txt"><strong>Nuestra web</strong><small>misionessporttech.com.ar</small></span>
+<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+</a>
+<div class="sep">Marcas y sponsors</div>
+<a class="btn" href="https://wa.me/34627031797?text=Hola%20Misiones%20Sport%20Tech!%20Me%20interesa%20anunciar%20mi%20marca%20en%20sus%20transmisiones%20y%20redes." target="_blank" rel="noopener">
+<span class="num">05</span>
+<span class="txt"><strong>Anunciá con nosotros</strong><small>Tu marca en las canchas de Misiones</small></span>
+<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+</a>
+<a class="btn" href="mailto:contacto@misionessporttech.com.ar">
+<span class="num">06</span>
+<span class="txt"><strong>Mail</strong><small>contacto@misionessporttech.com.ar</small></span>
+<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+</a>
+</nav>
+<footer>
+<p>© 2026 Misiones Sport Tech · Posadas, Misiones, Argentina</p>
+</footer>
+</main>
+</body>
+</html>
